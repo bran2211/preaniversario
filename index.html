@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Morada de Dios</title>
+  <link rel="stylesheet" href="estilos.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <h1>PRE-ANIVERSARIO</h1>
+    <p>Momentos que inspiran fe, amor y unidad</p>
+  </header>
+
+  <section class="galeria">
+    <div class="foto">
+      <img src="img/1.jpg" alt="Oración">
+      <div class="overlay">Ancianos de la Iglesia</div>
+    </div>
+    <div class="foto">
+      <img src="img/2.jpg" alt="Alabanza">
+      <div class="overlay">Fam. Pixabaj Godoy</div>
+    </div>
+    <div class="foto">
+      <img src="img/3.jpg" alt="Jóvenes">
+      <div class="overlay">Fam. González Saquic</div>
+    </div>
+    <div class="foto">
+      <img src="img/4.jpg" alt="Voluntariado">
+      <div class="overlay">Fam. García Alva</div>
+    </div>
+    <div class="foto">
+      <img src="img/5.jpg" alt="Familia">
+      <div class="overlay">Fam. Vásquez Cochoy</div>
+    </div>
+    <div class="foto">
+      <img src="img/6.jpg" alt="Culto de noche">
+      <div class="overlay">Fam. González Yac</div>
+    </div>
+    <div class="foto">
+      <img src="img/7.jpg" alt="Culto de noche">
+      <div class="overlay">Niños</div>
+    </div>
+    <div class="foto">
+      <img src="img/8.jpg" alt="Culto de noche">
+      <div class="overlay">Bebé</div>
+    </div>
+    <div class="foto">
+      <img src="img/9.jpg" alt="Culto de noche">
+      <div class="overlay">Fam. Vásquez García</div>
+    </div>
+    <div class="foto">
+      <img src="img/10.jpg" alt="Culto de noche">
+      <div class="overlay">Fam. González Tun</div>
+    </div>
+    <div class="foto">
+      <img src="img/11.jpg" alt="Culto de noche">
+      <div class="overlay">Fam. González Tun</div>
+    </div>
+    <div class="foto">
+      <img src="img/12.jpg" alt="Culto de noche">
+      <div class="overlay">Fam. Limatuj Chávez</div>
+    </div>
+    <div class="foto">
+      <img src="img/13.jpg" alt="Culto de noche">
+      <div class="overlay">Orlando Px</div>
+    </div>
+    <div class="video">
+  <video controls poster="img/video.jpg">
+    <source src="img/Anuncio.mp4" type="video/mp4">
+    Tu navegador no soporta el video HTML5.
+  </video>
+  <div class="overlay">Reprodúcelo.</div>
+</div>
+  <div class="foto">
+      <img src="img/LOGOTIPO ADONAI.jpg" alt="Culto de noche">
+      <div class="overlay">Somos la futura iglesia.</div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Iglesia Morada de Dios- by Branly</p>
+  </footer>
+
+  <!-- Lightbox contenedor -->
+<div id="lightbox" class="lightbox">
+  <span class="cerrar" onclick="cerrarLightbox()">&times;</span>
+  <img class="lightbox-img" id="imagenAmpliada" src="" alt="">
+</div>
+
+<script>
+  // Abre la imagen en lightbox
+  const lightbox = document.getElementById('lightbox');
+  const lightboxImg = document.getElementById('imagenAmpliada');
+  document.querySelectorAll('.foto img').forEach(img => {
+    img.addEventListener('click', () => {
+      lightbox.style.display = 'flex';
+      lightboxImg.src = img.src;
+      lightboxImg.alt = img.alt;
+    });
+  });
+  function cerrarLightbox() {
+    lightbox.style.display = 'none';
+  }
+</script>
+
+</body>
+</html>
